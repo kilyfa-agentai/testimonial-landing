@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testimonial Landing Page</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+            color: white;
+        }
+        
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+        
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-bottom: 60px;
+        }
+        
+        .stat-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #667eea;
+        }
+        
+        .stat-label {
+            color: #666;
+            margin-top: 5px;
+        }
+        
+        .testimonials {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+        
+        .testi-card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            position: relative;
+            transition: transform 0.3s;
+        }
+        
+        .testi-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .quote-icon {
+            font-size: 3rem;
+            color: #667eea;
+            opacity: 0.3;
+            position: absolute;
+            top: 10px;
+            left: 20px;
+        }
+        
+        .testi-text {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 20px;
+            color: #555;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .testi-author {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        
+        .author-info h4 {
+            color: #333;
+            margin-bottom: 3px;
+        }
+        
+        .author-info p {
+            color: #888;
+            font-size: 0.9rem;
+        }
+        
+        .stars {
+            color: #ffc107;
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+        }
+        
+        .cta-section {
+            background: white;
+            padding: 60px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        
+        .cta-section h2 {
+            font-size: 2.2rem;
+            margin-bottom: 20px;
+            color: #333;
+        }
+        
+        .cta-section p {
+            font-size: 1.1rem;
+            color: #666;
+            margin-bottom: 30px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 15px 40px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+        }
+        
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: white;
+            opacity: 0.8;
+        }
+        
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            
+            .testimonials {
+                grid-template-columns: 1fr;
+            }
+            
+            .cta-section {
+                padding: 40px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>⭐ Apa Kata Mereka?</h1>
+            <p>Testimoni dari pengguna yang telah merasakan manfaatnya</p>
+        </header>
+        
+        <div class="stats">
+            <div class="stat-card">
+                <div class="stat-number">10K+</div>
+                <div class="stat-label">Pengguna Aktif</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">4.9</div>
+                <div class="stat-label">Rating Rata-rata</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">98%</div>
+                <div class="stat-label">Tingkat Kepuasan</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">24/7</div>
+                <div class="stat-label">Dukungan Pelanggan</div>
+            </div>
+        </div>
+        
+        <div class="testimonials">
+            <div class="testi-card">
+                <div class="quote-icon">"</div>
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p class="testi-text">Platform yang sangat membantu! Sejak menggunakan layanan ini, produktivitas saya meningkat signifikan. Interface yang user-friendly dan fitur yang lengkap membuat pekerjaan jadi lebih efisien.</p>
+                <div class="testi-author">
+                    <div class="author-avatar">AB</div>
+                    <div class="author-info">
+                        <h4>Andi Budiman</h4>
+                        <p>CEO Startup Tech</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="testi-card">
+                <div class="quote-icon">"</div>
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p class="testi-text">Saya sangat puas dengan layanan yang diberikan. Tim support sangat responsif dan selalu siap membantu. Hasilnya melebihi ekspektasi saya. Highly recommended!</p>
+                <div class="testi-author">
+                    <div class="author-avatar">SR</div>
+                    <div class="author-info">
+                        <h4>Siti Rahayu</h4>
+                        <p>Digital Marketing Manager</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="testi-card">
+                <div class="quote-icon">"</div>
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p class="testi-text">Investasi terbaik yang pernah saya lakukan. ROI yang didapat sangat memuaskan. Sistem yang transparan dan terpercaya membuat saya merasa aman bertransaksi.</p>
+                <div class="testi-author">
+                    <div class="author-avatar">DP</div>
+                    <div class="author-info">
+                        <h4>Dedi Pratama</h4>
+                        <p>Professional Trader</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="testi-card">
+                <div class="quote-icon">"</div>
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p class="testi-text">Sebagai pemula, saya awalnya ragu. Tapi ternyata sangat mudah digunakan! Tutorial yang lengkap dan komunitas yang supportive membuat learning curve jadi lebih pendek.</p>
+                <div class="testi-author">
+                    <div class="author-avatar">ML</div>
+                    <div class="author-info">
+                        <h4>Maya Lestari</h4>
+                        <p>Freelance Designer</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="testi-card">
+                <div class="quote-icon">"</div>
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p class="testi-text">Fitur-fiturnya sangat lengkap dan powerful. Saya sudah mencoba berbagai platform sebelumnya, tapi ini yang terbaik. Harga yang kompetitif dengan kualitas premium!</p>
+                <div class="testi-author">
+                    <div class="author-avatar">RW</div>
+                    <div class="author-info">
+                        <h4>Rudi Wijaya</h4>
+                        <p>Software Engineer</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="testi-card">
+                <div class="quote-icon">"</div>
+                <div class="stars">⭐⭐⭐⭐⭐</div>
+                <p class="testi-text">Tidak menyesal bergabung! Sudah 6 bulan menggunakan layanan ini dan hasilnya konsisten. Tim yang profesional dan selalu update dengan perkembangan terbaru.</p>
+                <div class="testi-author">
+                    <div class="author-avatar">NK</div>
+                    <div class="author-info">
+                        <h4>Nina Kusuma</h4>
+                        <p>Business Owner</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="cta-section">
+            <h2>Siap Merasakan Manfaatnya?</h2>
+            <p>Bergabung dengan ribuan pengguna lainnya yang telah merasakan transformasi positif. Mulai perjalanan Anda sekarang!</p>
+            <a href="#" class="btn">Mulai Sekarang →</a>
+        </div>
+        
+        <footer>
+            <p>&copy; 2026 Testimonial Page. Created with ❤️</p>
+        </footer>
+    </div>
+</body>
+</html>
